@@ -1,5 +1,5 @@
 name: Relatório de erro (Português do Brasil)
-description: Relate um problema no Akyn Now Playing Dock
+description: Relate um problema no TuneDock
 title: "[Erro][PT-BR] "
 
 body:
@@ -14,7 +14,7 @@ body:
     attributes:
       label: Versão
       description: Informe a versão exibida na janela de gerenciamento.
-      placeholder: "Exemplo: 1.2.9"
+      placeholder: "Exemplo: 2.0.0-candidate1-rev11"
     validations:
       required: true
 
@@ -51,8 +51,8 @@ body:
       label: Passos para reproduzir
       description: Liste as etapas necessárias para reproduzir o problema.
       placeholder: |
-        1. Execute o arquivo setup.bat
-        2. Clique em Instalação / Atualização
+        1. Extraia todo o conteúdo do ZIP
+        2. Abra Setup.exe na pasta extraída
         3. Uma mensagem de erro é exibida
     validations:
       required: true
@@ -72,7 +72,7 @@ body:
       label: Capturas de tela, TXT de diagnóstico e TXT de logs
       description: |
         Arraste e solte imagens ou arquivos TXT neste campo.
-        Os arquivos podem ser criados pelos botões "診断TXT" e "報告用ログTXT" na janela de gerenciamento.
+        Anexe as informações de diagnóstico ou os logs disponíveis na sua versão.
       placeholder: Arraste e solte as imagens ou os arquivos TXT aqui.
 
   - type: textarea

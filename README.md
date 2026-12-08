@@ -1,10 +1,12 @@
-# Akyn Now Playing Dock - Support
+# TuneDock - Support
 
-Akyn Now Playing Dockのサポート・不具合報告・改善提案用リポジトリです。
+TuneDock（旧称 Akyn Now Playing Dock）のサポート・不具合報告・改善提案用リポジトリです。
 
-This repository is for support, bug reports, and feature requests for Akyn Now Playing Dock.
+This repository is for support, bug reports, and feature requests for TuneDock (formerly Akyn Now Playing Dock).
 
-Este repositório é destinado ao suporte, relatórios de erros e sugestões de melhorias do Akyn Now Playing Dock.
+Este repositório é destinado ao suporte, relatórios de erros e sugestões de melhorias do TuneDock (anteriormente Akyn Now Playing Dock).
+
+[TuneDock の配布・導入 / Download and setup / Download e instalação](https://github.com/akyn171/AkynNowPlayingDock)
 
 ---
 
@@ -18,9 +20,9 @@ Este repositório é destinado ao suporte, relatórios de erros e sugestões de 
 
 # 日本語
 
-## Akyn Now Playing Dockについて
+## TuneDockについて
 
-Akyn Now Playing Dockは、YouTubeで再生中の曲名などを取得し、OBS上へ表示するためのWindows向けツールです。
+TuneDockは、YouTubeで再生中の曲名などを取得し、OBS上へ表示するためのWindows向けツールです。
 
 このリポジトリでは、以下を受け付けています。
 
@@ -72,9 +74,9 @@ https://github.com/akyn171/AkynNowPlayingDock-Support/issues/new/choose
 
 # English
 
-## About Akyn Now Playing Dock
+## About TuneDock
 
-Akyn Now Playing Dock is a Windows tool that retrieves information about the currently playing YouTube track and displays it in OBS.
+TuneDock is a Windows tool that retrieves information about the currently playing YouTube track and displays it in OBS.
 
 This repository accepts:
 
@@ -126,9 +128,9 @@ Remove or hide any personal information before submitting an Issue.
 
 # Português do Brasil
 
-## Sobre o Akyn Now Playing Dock
+## Sobre o TuneDock
 
-O Akyn Now Playing Dock é uma ferramenta para Windows que obtém informações da música reproduzida no YouTube e as exibe no OBS.
+O TuneDock é uma ferramenta para Windows que obtém informações da música reproduzida no YouTube e as exibe no OBS.
 
 Este repositório aceita:
 
