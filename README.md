@@ -6,7 +6,7 @@ This repository is for support, bug reports, and feature requests for TuneDock (
 
 Este repositório é destinado ao suporte, relatórios de erros e sugestões de melhorias do TuneDock (anteriormente Akyn Now Playing Dock).
 
-[TuneDock の配布・導入 / Download and setup / Download e instalação](https://github.com/akyn171/AkynNowPlayingDock)
+[TuneDock の配布・導入 / Download and setup / Download e instalação](https://github.com/akyn171/TuneDock)
 
 ---
 
